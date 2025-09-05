@@ -1,0 +1,9 @@
+<resources>
+    <string-array name="dificultad_array">
+        <item>Seleccione dificultad</item>
+        <item>Fácil</item>
+        <item>Medio</item>
+        <item>Difícil</item>
+    </string-array>
+</resources>
+

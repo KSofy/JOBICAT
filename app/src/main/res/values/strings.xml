@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">application</string>
+    <string name="dificultad_label">Dificultad: %1$s</string>
+</resources>
